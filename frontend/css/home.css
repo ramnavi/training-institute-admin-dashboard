@@ -1,0 +1,2695 @@
+/* =========================================================
+   THUNDER SPORTS CLUB
+   PREMIUM LIGHT ADMIN + WEBSITE STYLES
+   ========================================================= */
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #ffffff;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   WEBSITE HEADER
+   ========================================================= */
+
+header {
+    padding: 15px 40px;
+    background: #111827;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-container h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 24px;
+}
+
+.logo-container p {
+    color: #cbd5e1;
+    margin: 4px 0 0;
+    font-size: 13px;
+}
+
+nav {
+    margin-top: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #f5a900;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 50px;
+    background: #f7f9fc;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.academy-name {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-h2 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin: 0 0 20px;
+}
+
+.hero-description {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.class-info {
+    margin-top: 25px;
+    line-height: 1.5;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #172033;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #263754;
+}
+
+.btn-secondary {
+    border: 2px solid #172033;
+    color: #172033;
+}
+
+.btn-secondary:hover {
+    background: #172033;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   WEBSITE SECTIONS
+   ========================================================= */
+
+.instructor {
+    padding: 100px 50px;
+    background: #ffffff;
+}
+
+.instructor-content {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-label {
+    color: #c78500;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.instructor h2 {
+    font-size: 40px;
+    margin: 15px 0 10px;
+}
+
+.instructor h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.instructor p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   PROGRAMS
+   ========================================================= */
+
+.programs {
+    padding: 100px 50px;
+    background: #f7f9fc;
+}
+
+.programs-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.programs-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.programs-header > p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.program-cards {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.program-card {
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+}
+
+.program-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.program-card p {
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SCHEDULE
+   ========================================================= */
+
+.schedule {
+    padding: 100px 50px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.schedule-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.schedule-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.schedule-header > p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.schedule-header h3 {
+    margin-top: 30px;
+}
+
+.schedule-cards {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.schedule-card {
+    padding: 40px;
+    background: #f7f9fc;
+    border-radius: 10px;
+    border-top: 4px solid #f5a900;
+}
+
+.schedule-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.time {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.fee {
+    margin-top: 50px;
+}
+
+.fee p {
+    margin: 5px;
+}
+
+.fee h2 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-section {
+    padding: 100px 50px;
+    background: #f7f9fc;
+}
+
+.contact-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.contact-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.contact-header > p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.contact-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.contact-card p {
+    line-height: 1.7;
+}
+
+.contact-card .btn-primary {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   JOIN / ENQUIRY FORM
+   ========================================================= */
+
+.join-section {
+    padding: 100px 50px;
+    background: #ffffff;
+}
+
+.join-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.join-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.join-header > p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.enquiry-form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cfd6df;
+    border-radius: 7px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d99a12;
+    box-shadow: 0 0 0 3px rgba(245, 169, 0, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.enquiry-form .btn-primary {
+    border: none;
+    cursor: pointer;
+    padding: 14px 28px;
+}
+
+
+/* =========================================================
+   ENQUIRY PAGE - PREMIUM INTERACTIONS
+========================================================= */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =========================================================
+   SECTION REVEAL
+========================================================= */
+
+.instructor,
+.programs,
+.schedule,
+.contact-section,
+.join-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.section-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   HERO ENTRANCE
+========================================================= */
+
+.hero-content {
+    animation: heroEnter 0.8s ease forwards;
+}
+
+@keyframes heroEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.hero-buttons a {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   PROGRAM CARDS
+========================================================= */
+
+.program-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+   SCHEDULE CARDS
+========================================================= */
+
+.schedule-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.schedule-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+   CONTACT CARDS
+========================================================= */
+
+.contact-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+   ENQUIRY FORM
+========================================================= */
+
+.enquiry-form {
+    transition:
+        transform 0.3s ease;
+}
+
+
+.form-group {
+    transition:
+        transform 0.2s ease;
+}
+
+
+.form-group:focus-within {
+    transform: translateX(3px);
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.2s ease;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   SUBMIT AREA
+========================================================= */
+
+.enquiry-submit-area {
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.enquiry-submit-button {
+    position: relative;
+
+    min-width: 170px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        opacity 0.25s ease;
+}
+
+
+.enquiry-submit-button:hover:not(:disabled) {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.enquiry-submit-button:active:not(:disabled) {
+
+    transform: translateY(0);
+
+}
+
+
+.enquiry-submit-button:disabled {
+
+    cursor: not-allowed;
+
+    opacity: 0.75;
+
+}
+
+
+/* =========================================================
+   SUBMIT LOADER
+========================================================= */
+
+.submit-loader {
+
+    display: inline-block;
+
+    width: 16px;
+    height: 16px;
+
+    margin-left: 8px;
+
+    vertical-align: middle;
+
+    border:
+        2px solid rgba(255, 255, 255, 0.45);
+
+    border-top-color:
+        white;
+
+    border-radius: 50%;
+
+    animation:
+        submitSpin 0.7s linear infinite;
+}
+
+
+@keyframes submitSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================================================
+   ENQUIRY RESPONSE MESSAGE
+========================================================= */
+
+.enquiry-message {
+
+    margin: 15px 0 0;
+
+    padding: 0;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    opacity: 0;
+
+    transform: translateY(-5px);
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.enquiry-message.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+
+.enquiry-message.success {
+
+    color: #15803d;
+}
+
+
+.enquiry-message.error {
+
+    color: #dc2626;
+}
+
+
+/* =========================================================
+   SUCCESS POP
+========================================================= */
+
+.enquiry-success-pop {
+
+    position: fixed;
+
+    top: 25px;
+    right: 25px;
+
+    z-index: 9999;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    max-width: 360px;
+
+    padding: 16px 20px;
+
+    background: white;
+
+    border-left:
+        4px solid #16a34a;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.14);
+
+    animation:
+        successPopIn 0.45s ease forwards;
+}
+
+
+.success-icon {
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #dcfce7;
+
+    color: #15803d;
+
+    border-radius: 50%;
+
+    font-weight: bold;
+
+}
+
+
+.success-text strong {
+
+    display: block;
+
+    color: #111827;
+
+    margin-bottom: 3px;
+
+}
+
+
+.success-text span {
+
+    color: #6b7280;
+
+    font-size: 13px;
+
+}
+
+
+@keyframes successPopIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(-15px) translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) translateX(0);
+    }
+
+}
+
+
+.enquiry-success-pop.hide {
+
+    animation:
+        successPopOut 0.35s ease forwards;
+}
+
+
+@keyframes successPopOut {
+
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .enquiry-success-pop {
+
+        left: 15px;
+        right: 15px;
+
+        top: 15px;
+
+        max-width: none;
+
+    }
+
+    .enquiry-submit-button {
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* =========================================
+   HOME PAGE - SECTION VISIBILITY FIX
+========================================= */
+
+body:not(.admin-login-page) main section {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    display: block !important;
+}
+
+/* Keep the card/grid layouts working */
+.program-cards,
+.schedule-cards,
+.contact-grid,
+.form-row {
+    display: grid !important;
+}
+
+.program-cards {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.schedule-cards {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.contact-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.form-row {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* =========================================================
+   THUNDER SPORTS CLUB
+   PREMIUM ENQUIRY SECTION
+   ========================================================= */
+
+.join-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 8%;
+    background:
+        linear-gradient(
+            135deg,
+            #f8fafc 0%,
+            #f5f7fa 55%,
+            #fffaf0 100%
+        );
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+/* subtle background grid */
+
+.join-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 32, 51, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(23, 32, 51, 0.035) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   MAIN LAYOUT
+   ========================================================= */
+
+.join-section {
+    gap: 80px;
+}
+
+.join-header {
+    position: relative;
+    z-index: 1;
+
+    width: 50%;
+    max-width: 620px;
+
+    margin: 0;
+    text-align: left;
+}
+
+.join-header .section-label {
+    color: #d98f00;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.join-header h2 {
+    margin: 18px 0;
+
+    color: #172033;
+
+    font-size: 52px;
+    line-height: 1.08;
+    font-weight: 800;
+}
+
+.join-header h2::after {
+    content: "";
+
+    display: block;
+
+    width: 65px;
+    height: 4px;
+
+    margin-top: 22px;
+
+    background: #f5a900;
+
+    border-radius: 5px;
+}
+
+.join-header > p:last-child {
+    max-width: 560px;
+
+    color: #64748b;
+
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   ENQUIRY FORM CARD
+   ========================================================= */
+
+.enquiry-form {
+    position: relative;
+    z-index: 2;
+
+    width: 50%;
+    max-width: 600px;
+
+    margin: 0;
+
+    padding: 38px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 50px
+        rgba(15, 23, 42, 0.10);
+
+    border-top: 3px solid #f5a900;
+}
+
+
+/* =========================================================
+   FORM GROUPS
+   ========================================================= */
+
+.enquiry-form .form-group {
+    margin-bottom: 20px;
+}
+
+.enquiry-form label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #172033;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px 14px;
+
+    background: #f8fafc;
+
+    color: #172033;
+
+    border: 1px solid #d7dce3;
+
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.enquiry-form input:focus,
+.enquiry-form select:focus,
+.enquiry-form textarea:focus {
+    outline: none;
+
+    background: #ffffff;
+
+    border-color: #f5a900;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(245, 169, 0, 0.12);
+}
+
+.enquiry-form input::placeholder,
+.enquiry-form textarea::placeholder {
+    color: #9ca3af;
+}
+
+
+/* =========================================================
+   FORM ROW
+   ========================================================= */
+
+.enquiry-form .form-row {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON
+   ========================================================= */
+
+.enquiry-form .btn-primary {
+    position: relative;
+
+    width: 100%;
+
+    margin-top: 5px;
+
+    padding: 14px 20px;
+
+    background: #172033;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.enquiry-form .btn-primary:hover {
+    background: #f5a900;
+
+    color: #172033;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(245, 169, 0, 0.22);
+}
+
+.enquiry-form .btn-primary:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   SUBMIT LOADING STATE
+   ========================================================= */
+
+.enquiry-form .btn-primary.loading {
+    pointer-events: none;
+
+    color: transparent;
+}
+
+.enquiry-form .btn-primary.loading::after {
+    content: "";
+
+    position: absolute;
+
+    width: 17px;
+    height: 17px;
+
+    left: 50%;
+    top: 50%;
+
+    margin-left: -8px;
+    margin-top: -8px;
+
+    border: 2px solid rgba(255,255,255,0.35);
+
+    border-top-color: #ffffff;
+
+    border-radius: 50%;
+
+    animation:
+        enquirySpin 0.7s linear infinite;
+}
+
+@keyframes enquirySpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   SUCCESS / ERROR MESSAGE
+   ========================================================= */
+
+.enquiry-message {
+    margin-top: 16px;
+
+    padding: 12px 14px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    animation:
+        enquiryMessageIn 0.3s ease;
+}
+
+.enquiry-message.success {
+    background: #ecfdf3;
+    color: #15803d;
+
+    border: 1px solid #bbf7d0;
+}
+
+.enquiry-message.error {
+    background: #fef2f2;
+    color: #dc2626;
+
+    border: 1px solid #fecaca;
+}
+
+@keyframes enquiryMessageIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .join-section {
+        flex-direction: column;
+
+        padding: 80px 25px;
+
+        gap: 45px;
+    }
+
+    .join-header,
+    .enquiry-form {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .join-header {
+        text-align: center;
+    }
+
+    .join-header h2::after {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .join-header > p:last-child {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .join-section {
+        padding: 60px 18px;
+    }
+
+    .join-header h2 {
+        font-size: 38px;
+    }
+
+    .join-header > p:last-child {
+        font-size: 16px;
+    }
+
+    .enquiry-form {
+        padding: 24px 20px;
+        border-radius: 14px;
+    }
+
+    .enquiry-form .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* =========================================================
+   THUNDER SPORTS CLUB - HOME PAGE FINAL FIX
+   ========================================================= */
+
+/* Make sure all public home sections are visible */
+body:not(.admin-login-page) .hero,
+body:not(.admin-login-page) .instructor,
+body:not(.admin-login-page) .programs,
+body:not(.admin-login-page) .schedule,
+body:not(.admin-login-page) .contact-section,
+body:not(.admin-login-page) .join-section {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+}
+
+/* =========================================================
+   HOME HEADER
+   ========================================================= */
+
+body:not(.admin-login-page) > header {
+    position: relative;
+    z-index: 10;
+    min-height: 80px;
+    box-sizing: border-box;
+}
+
+body:not(.admin-login-page) .logo-container {
+    flex-shrink: 0;
+}
+
+body:not(.admin-login-page) nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+body:not(.admin-login-page) nav a {
+    margin-left: 0;
+    transition: color 0.25s ease;
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+body:not(.admin-login-page) .hero {
+    min-height: 560px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(
+            135deg,
+            #f8fafc 0%,
+            #f5f7fa 60%,
+            #fffaf0 100%
+        );
+}
+
+body:not(.admin-login-page) .hero-content {
+    max-width: 760px;
+}
+
+body:not(.admin-login-page) .academy-name {
+    color: #d98f00;
+    font-weight: 800;
+}
+
+body:not(.admin-login-page) .hero-h2 {
+    color: #172033;
+}
+
+body:not(.admin-login-page) .hero-description {
+    color: #64748b;
+    max-width: 650px;
+}
+
+body:not(.admin-login-page) .class-info {
+    color: #334155;
+}
+
+body:not(.admin-login-page) .hero-buttons a {
+    border-radius: 8px;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+body:not(.admin-login-page) .hero-buttons a:hover {
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   COMMON SECTIONS
+   ========================================================= */
+
+body:not(.admin-login-page) .instructor,
+body:not(.admin-login-page) .programs,
+body:not(.admin-login-page) .schedule,
+body:not(.admin-login-page) .contact-section,
+body:not(.admin-login-page) .join-section {
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   ABOUT
+   ========================================================= */
+
+body:not(.admin-login-page) .instructor {
+    padding: 100px 8%;
+    background: #ffffff;
+}
+
+body:not(.admin-login-page) .instructor-content {
+    max-width: 800px;
+}
+
+body:not(.admin-login-page) .instructor h2 {
+    color: #172033;
+}
+
+body:not(.admin-login-page) .instructor h3 {
+    color: #d98f00;
+}
+
+body:not(.admin-login-page) .instructor p {
+    color: #64748b;
+}
+
+/* =========================================================
+   PROGRAMS
+   ========================================================= */
+
+body:not(.admin-login-page) .programs {
+    padding: 100px 8%;
+    background: #f5f7fa;
+}
+
+body:not(.admin-login-page) .program-cards {
+    max-width: 1000px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+body:not(.admin-login-page) .program-card {
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+body:not(.admin-login-page) .program-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(245, 169, 0, 0.5);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+}
+
+body:not(.admin-login-page) .program-card h3 {
+    color: #172033;
+}
+
+body:not(.admin-login-page) .program-card p {
+    color: #64748b;
+}
+
+/* =========================================================
+   SCHEDULE
+   ========================================================= */
+
+body:not(.admin-login-page) .schedule {
+    padding: 100px 8%;
+    background: #ffffff;
+}
+
+body:not(.admin-login-page) .schedule-cards {
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 0 auto;
+}
+
+/* Fix the existing nested schedule-card structure */
+body:not(.admin-login-page) .schedule > .schedule-card {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+body:not(.admin-login-page) .schedule > .schedule-card > .schedule-card {
+    padding: 35px;
+    background: #f5f7fa;
+    border-radius: 12px;
+    border-top: 4px solid #f5a900;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+    transition: transform 0.25s ease;
+}
+
+body:not(.admin-login-page) .schedule > .schedule-card > .schedule-card:hover {
+    transform: translateY(-5px);
+}
+
+body:not(.admin-login-page) .schedule-card h3 {
+    color: #172033;
+}
+
+body:not(.admin-login-page) .schedule .time {
+    color: #d98f00;
+}
+
+/* =========================================================
+   FEE
+   ========================================================= */
+
+body:not(.admin-login-page) .fee {
+    text-align: center;
+    margin-top: 55px;
+}
+
+body:not(.admin-login-page) .fee p {
+    color: #64748b;
+}
+
+body:not(.admin-login-page) .fee h2 {
+    color: #172033;
+}
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+body:not(.admin-login-page) .contact-section {
+    padding: 100px 8%;
+    background: #f5f7fa;
+}
+
+body:not(.admin-login-page) .contact-grid {
+    max-width: 1100px;
+}
+
+body:not(.admin-login-page) .contact-card {
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+body:not(.admin-login-page) .contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+}
+
+body:not(.admin-login-page) .contact-card h3 {
+    color: #172033;
+}
+
+body:not(.admin-login-page) .contact-card p {
+    color: #64748b;
+}
+
+/* =========================================================
+   ENQUIRY / JOIN
+   ========================================================= */
+
+body:not(.admin-login-page) .join-section {
+    padding: 100px 8%;
+    background: #ffffff;
+}
+
+body:not(.admin-login-page) .enquiry-form {
+    max-width: 760px;
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+body:not(.admin-login-page) .form-group label {
+    color: #172033;
+}
+
+body:not(.admin-login-page) .form-group input,
+body:not(.admin-login-page) .form-group select,
+body:not(.admin-login-page) .form-group textarea {
+    background: #ffffff;
+    color: #172033;
+}
+
+body:not(.admin-login-page) .enquiry-form .btn-primary {
+    background: #172033;
+    color: #ffffff;
+    border-radius: 8px;
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+body:not(.admin-login-page) .enquiry-form .btn-primary:hover {
+    background: #d98f00;
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   SECTION ANIMATION
+   Professional - NOT exaggerated
+   ========================================================= */
+
+body:not(.admin-login-page) .instructor,
+body:not(.admin-login-page) .programs,
+body:not(.admin-login-page) .schedule,
+body:not(.admin-login-page) .contact-section,
+body:not(.admin-login-page) .join-section {
+    animation: homeSectionFade 0.7s ease both;
+}
+
+@keyframes homeSectionFade {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    body:not(.admin-login-page) > header {
+        padding: 15px 20px;
+    }
+
+    body:not(.admin-login-page) nav {
+        gap: 12px;
+    }
+
+    body:not(.admin-login-page) nav a {
+        font-size: 13px;
+    }
+
+    body:not(.admin-login-page) .hero {
+        padding: 70px 30px;
+    }
+
+    body:not(.admin-login-page) .program-cards {
+        grid-template-columns: 1fr;
+    }
+
+    body:not(.admin-login-page) .schedule > .schedule-card {
+        grid-template-columns: 1fr;
+    }
+
+    body:not(.admin-login-page) .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    body:not(.admin-login-page) > header {
+        display: block;
+    }
+
+    body:not(.admin-login-page) .logo-container {
+        margin-bottom: 15px;
+    }
+
+    body:not(.admin-login-page) nav {
+        flex-wrap: wrap;
+        gap: 10px 15px;
+    }
+
+    body:not(.admin-login-page) .hero {
+        padding: 60px 20px;
+        min-height: 500px;
+    }
+
+    body:not(.admin-login-page) .hero-h2 {
+        font-size: 38px;
+    }
+
+    body:not(.admin-login-page) .hero-description {
+        font-size: 17px;
+    }
+
+    body:not(.admin-login-page) .instructor,
+    body:not(.admin-login-page) .programs,
+    body:not(.admin-login-page) .schedule,
+    body:not(.admin-login-page) .contact-section,
+    body:not(.admin-login-page) .join-section {
+        padding: 70px 20px;
+    }
+
+    body:not(.admin-login-page) .enquiry-form {
+        padding: 22px;
+    }
+
+    body:not(.admin-login-page) .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* =========================================================
+   THUNDER HOME PAGE - UNIVERSAL BUTTON STYLE
+   ========================================================= */
+
+.home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 44px;
+    padding: 12px 20px;
+
+    background: #172033;
+    color: #ffffff;
+
+    border: 1px solid #172033;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.home-btn:hover {
+    background: #d98f00;
+    border-color: #d98f00;
+    color: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 18px rgba(23, 32, 51, 0.15);
+}
+
+.home-btn:active {
+    transform: translateY(0);
+}
+
+.home-btn-icon {
+    width: 17px;
+    height: 17px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.home-btn-icon svg {
+    width: 17px;
+    height: 17px;
+
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+   ========================================================= */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.hero-buttons .home-btn {
+    margin-right: 0;
+}
+
+
+/* =========================================================
+   CONTACT BUTTONS
+   ========================================================= */
+
+.contact-card .home-btn {
+    margin-top: 15px;
+}
+
+
+/* =========================================================
+   ENQUIRY SUBMIT BUTTON
+   Keep existing appearance but make it use the same system
+   ========================================================= */
+
+.enquiry-form .home-btn {
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-buttons .home-btn {
+        width: auto;
+    }
+
+}
+
+
+/* =========================================================
+   THUNDER SPORTS CLUB
+   FINAL HOME PAGE POLISH
+   ========================================================= */
+
+
+/* =========================================================
+   1. HOME PAGE BUTTON SYSTEM
+   ========================================================= */
+
+.hero-buttons .btn-primary,
+.hero-buttons .btn-secondary,
+.contact-card .btn-primary,
+.enquiry-form .btn-primary {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 44px;
+    padding: 11px 20px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+
+    box-sizing: border-box;
+}
+
+
+/* MAIN BUTTON */
+
+.hero-buttons .btn-primary,
+.contact-card .btn-primary,
+.enquiry-form .btn-primary {
+
+    background: #172033;
+    color: #ffffff;
+    border: 1px solid #172033;
+
+}
+
+
+.hero-buttons .btn-primary:hover,
+.contact-card .btn-primary:hover,
+.enquiry-form .btn-primary:hover {
+
+    background: #d98f00;
+    border-color: #d98f00;
+
+    color: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(23, 32, 51, 0.15);
+
+}
+
+
+/* SECONDARY HERO BUTTON */
+
+.hero-buttons .btn-secondary {
+
+    background: transparent;
+    color: #172033;
+
+    border: 1px solid #172033;
+
+}
+
+
+.hero-buttons .btn-secondary:hover {
+
+    background: #172033;
+    color: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(23, 32, 51, 0.12);
+
+}
+
+
+/* CLICK */
+
+.hero-buttons .btn-primary:active,
+.hero-buttons .btn-secondary:active,
+.contact-card .btn-primary:active,
+.enquiry-form .btn-primary:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* =========================================================
+   2. HERO - MORE PREMIUM WITHOUT CHANGING CONTENT
+   ========================================================= */
+
+.hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7f9fc 0%,
+            #f3f6fa 55%,
+            #fffaf0 100%
+        );
+
+}
+
+
+/* subtle grid */
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 32, 51, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(23, 32, 51, 0.035) 1px,
+            transparent 1px
+        );
+
+    background-size: 48px 48px;
+
+    pointer-events: none;
+
+}
+
+
+/* small accent glow */
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 360px;
+    height: 360px;
+
+    right: -120px;
+    bottom: -160px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(245, 169, 0, 0.16),
+            transparent 68%
+        );
+
+    pointer-events: none;
+
+}
+
+
+.hero-content {
+
+    position: relative;
+    z-index: 1;
+
+}
+
+
+/* =========================================================
+   3. HERO ENTRANCE
+   ========================================================= */
+
+@keyframes thunderHeroIn {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(18px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+
+.hero-content .academy-name {
+
+    animation:
+        thunderHeroIn 0.6s ease both;
+
+}
+
+
+.hero-content h2 {
+
+    animation:
+        thunderHeroIn 0.7s ease 0.08s both;
+
+}
+
+
+.hero-content .hero-description {
+
+    animation:
+        thunderHeroIn 0.7s ease 0.16s both;
+
+}
+
+
+.hero-content .class-info {
+
+    animation:
+        thunderHeroIn 0.7s ease 0.22s both;
+
+}
+
+
+.hero-content .hero-buttons {
+
+    animation:
+        thunderHeroIn 0.7s ease 0.3s both;
+
+}
+
+
+/* =========================================================
+   4. ABOUT / INSTRUCTOR - DISTINCT THUNDER SECTION
+   ========================================================= */
+
+.instructor {
+
+    position: relative;
+
+    background: #172033;
+
+    color: #ffffff;
+
+    overflow: hidden;
+
+}
+
+
+/* subtle diagonal visual */
+
+.instructor::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 420px;
+    height: 420px;
+
+    left: -180px;
+    top: -180px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid rgba(245, 169, 0, 0.18);
+
+}
+
+
+.instructor::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    right: -100px;
+    bottom: -120px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(245, 169, 0, 0.12),
+            transparent 70%
+        );
+
+}
+
+
+.instructor-content {
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+.instructor .section-label {
+
+    color: #f5a900;
+
+}
+
+
+.instructor h2 {
+
+    color: #ffffff;
+
+}
+
+
+.instructor h3 {
+
+    color: #f5a900;
+
+}
+
+
+.instructor p {
+
+    color: #d5dbe5;
+
+}
+
+
+/* =========================================================
+   5. PROGRAM CARDS
+   ========================================================= */
+
+.program-card {
+
+    position: relative;
+
+    border:
+        1px solid #e5e7eb;
+
+    box-shadow:
+        0 5px 20px rgba(15, 23, 42, 0.04);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+
+}
+
+
+.program-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: #f5a900;
+
+    transform:
+        scaleX(0);
+
+    transform-origin: left;
+
+    transition:
+        transform 0.25s ease;
+
+}
+
+
+.program-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color:
+        rgba(245, 169, 0, 0.45);
+
+    box-shadow:
+        0 14px 30px rgba(15, 23, 42, 0.10);
+
+}
+
+
+.program-card:hover::before {
+
+    transform:
+        scaleX(1);
+
+}
+
+
+/* =========================================================
+   6. SCHEDULE CARDS
+   ========================================================= */
+
+.schedule-card {
+
+    border-top:
+        4px solid #f5a900;
+
+    box-shadow:
+        0 5px 20px rgba(15, 23, 42, 0.04);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.schedule-card:hover {
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 12px 28px rgba(15, 23, 42, 0.09);
+
+}
+
+
+/* =========================================================
+   7. CONTACT CARDS
+   ========================================================= */
+
+.contact-card {
+
+    border:
+        1px solid #e5e7eb;
+
+    box-shadow:
+        0 5px 20px rgba(15, 23, 42, 0.04);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+
+}
+
+
+.contact-card:hover {
+
+    transform:
+        translateY(-5px);
+
+    border-color:
+        rgba(245, 169, 0, 0.4);
+
+    box-shadow:
+        0 12px 28px rgba(15, 23, 42, 0.09);
+
+}
+
+
+/* =========================================================
+   8. SCROLL REVEAL
+   ========================================================= */
+
+@keyframes thunderReveal {
+
+    from {
+
+        opacity: 0;
+        transform:
+            translateY(28px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+@supports (animation-timeline: view()) {
+
+    .instructor-content,
+    .programs-header,
+    .program-card,
+    .schedule-header,
+    .schedule-card,
+    .contact-header,
+    .contact-card,
+    .join-header,
+    .enquiry-form {
+
+        animation:
+            thunderReveal linear both;
+
+        animation-timeline:
+            view();
+
+        animation-range:
+            entry 0% entry 28%;
+
+    }
+
+}
+
+
+/* =========================================================
+   9. MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+
+        min-height: 520px;
+
+        padding:
+            60px 25px;
+
+    }
+
+
+    .hero-buttons {
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+    }
+
+
+    .hero-buttons a {
+
+        margin-right: 0;
+
+    }
+
+
+    .program-cards,
+    .schedule-cards {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+/* =========================================================
+   10. ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-content .academy-name,
+    .hero-content h2,
+    .hero-content .hero-description,
+    .hero-content .class-info,
+    .hero-content .hero-buttons {
+
+        animation: none;
+
+    }
+
+
+    .program-card,
+    .schedule-card,
+    .contact-card {
+
+        transition: none;
+
+    }
+
+
+    .program-card:hover,
+    .schedule-card:hover,
+    .contact-card:hover {
+
+        transform: none;
+
+    }
+
+}
+/* ========================================
+   INSTRUCTOR SECTION
+======================================== */
+
+.instructor {
+    position: relative;
+    padding: 110px 8%;
+    background: #f7f8fa;
+    overflow: hidden;
+}
+
+.instructor-content {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.instructor-text {
+    position: relative;
+    z-index: 2;
+}
+
+.instructor-text .section-label {
+    margin-bottom: 15px;
+}
+
+.instructor-text h2 {
+    margin: 0 0 10px;
+    font-size: 46px;
+    line-height: 1.1;
+    color: #111827;
+}
+
+.instructor-text h3 {
+    margin: 0 0 25px;
+    font-size: 20px;
+    color: #d88a00;
+}
+
+.instructor-text p {
+    max-width: 560px;
+    line-height: 1.8;
+    color: #5b6472;
+}
+
+
+/* ========================================
+   INSTRUCTOR IMAGE
+======================================== */
+
+.instructor-image {
+    position: relative;
+    min-height: 520px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.instructor-image-bg {
+    position: absolute;
+
+    width: 390px;
+    height: 390px;
+
+    right: 5%;
+    bottom: 20px;
+
+    border-radius: 50%;
+
+    background: #101827;
+
+    transform: rotate(-8deg);
+}
+
+.instructor-image img {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 470px;
+    height: 560px;
+
+    object-fit: contain;
+    object-position: center bottom;
+
+    display: block;
+
+    filter: drop-shadow(0 25px 30px rgba(0, 0, 0, 0.18));
+
+    transition:
+        transform 0.45s ease,
+        filter 0.45s ease;
+}
+
+.instructor-image:hover img {
+    transform: translateY(-8px) scale(1.02);
+
+    filter:
+        drop-shadow(0 30px 35px rgba(0, 0, 0, 0.22));
+}
+
+
+/* ========================================
+   BLACK BELT BADGE
+======================================== */
+
+.instructor-badge {
+    position: absolute;
+
+    z-index: 3;
+
+    right: 0;
+    bottom: 55px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 16px 22px;
+
+    background: #101827;
+    color: white;
+
+    border-left: 4px solid #d88a00;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.instructor-badge strong {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.instructor-badge span {
+    margin-top: 4px;
+
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .instructor {
+        padding: 80px 6%;
+    }
+
+    .instructor-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .instructor-text h2 {
+        font-size: 36px;
+    }
+
+    .instructor-image {
+        min-height: 450px;
+    }
+
+    .instructor-image img {
+        height: 470px;
+        max-width: 100%;
+    }
+
+    .instructor-image-bg {
+        width: 320px;
+        height: 320px;
+        right: 50%;
+        transform: translateX(50%) rotate(-8deg);
+    }
+
+    .instructor-badge {
+        right: 5%;
+        bottom: 35px;
+    }
+
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Signup - Thunder Sports Club</title>
+    <link rel="stylesheet" href="../css/signup.css">
+</head>
+
+<body class="admin-signup-page">
+
+    <div class="signup-background" aria-hidden="true">
+        <div class="background-grid"></div>
+        <div class="background-glow glow-one"></div>
+        <div class="background-glow glow-two"></div>
+    </div>
+
+    <main class="signup-main">
+
+        <section class="signup-intro">
+            <p class="signup-kicker">THUNDER SPORTS CLUB</p>
+
+            <h1>
+                Build the Team.<br>
+                <span>Lead Strong.</span>
+            </h1>
+
+            <p class="signup-description">
+                Create a secure administrator account to manage student
+                enquiries, follow-ups, payments and club operations.
+            </p>
+
+            <div class="signup-features">
+                <div class="signup-feature">
+                    <span>01</span>
+                    <p>Student Management</p>
+                </div>
+
+                <div class="signup-feature">
+                    <span>02</span>
+                    <p>Enquiry Tracking</p>
+                </div>
+
+                <div class="signup-feature">
+                    <span>03</span>
+                    <p>Payment Management</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="admin-signup-card">
+
+            <div class="signup-card-top">
+                <div class="signup-icon">⚡</div>
+
+                <div>
+                    <p class="section-label">SECURE ACCESS</p>
+                    <h2>Create Admin Account</h2>
+                </div>
+            </div>
+
+            <p class="signup-subtitle">
+                Create a new administrator account to access the dashboard.
+            </p>
+
+
+            <form id="adminSignupForm">
+
+                <div class="signup-field">
+                    <label for="username">Username</label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">◉</span>
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="Enter username"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <div class="signup-field">
+                    <label for="password">Password</label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">◆</span>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <div class="signup-field">
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <div class="input-wrapper">
+                        <span class="input-icon">◆</span>
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+                </div>
+
+
+                <button type="submit" class="signup-button">
+                    Create Admin
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <p id="signupMessage" class="signup-message"></p>
+
+            </form>
+
+
+            <div class="signup-security">
+                <span>🔒</span>
+                <p>Authorized personnel only</p>
+            </div>
+
+            <p class="login-link">
+                Already have an admin account?
+                <a href="admin-login.html">Login here</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="../js/admin-signup.js"></script>
+</body>
+</html>

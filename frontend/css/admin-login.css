@@ -1,0 +1,1990 @@
+/* =========================================================
+   THUNDER SPORTS CLUB
+   PREMIUM LIGHT ADMIN + WEBSITE STYLES
+   ========================================================= */
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #ffffff;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   WEBSITE HEADER
+   ========================================================= */
+
+header {
+    padding: 15px 40px;
+    background: #111827;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-container h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 24px;
+}
+
+.logo-container p {
+    color: #cbd5e1;
+    margin: 4px 0 0;
+    font-size: 13px;
+}
+
+nav {
+    margin-top: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #f5a900;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 50px;
+    background: #f7f9fc;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.academy-name {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-h2 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin: 0 0 20px;
+}
+
+.hero-description {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.class-info {
+    margin-top: 25px;
+    line-height: 1.5;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #172033;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #263754;
+}
+
+.btn-secondary {
+    border: 2px solid #172033;
+    color: #172033;
+}
+
+.btn-secondary:hover {
+    background: #172033;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   WEBSITE SECTIONS
+   ========================================================= */
+
+.instructor {
+    padding: 100px 50px;
+    background: #ffffff;
+}
+
+.instructor-content {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-label {
+    color: #c78500;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.instructor h2 {
+    font-size: 40px;
+    margin: 15px 0 10px;
+}
+
+.instructor h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.instructor p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   PROGRAMS
+   ========================================================= */
+
+.programs {
+    padding: 100px 50px;
+    background: #f7f9fc;
+}
+
+.programs-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.programs-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.programs-header > p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.program-cards {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.program-card {
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+}
+
+.program-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.program-card p {
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SCHEDULE
+   ========================================================= */
+
+.schedule {
+    padding: 100px 50px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.schedule-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.schedule-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.schedule-header > p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.schedule-header h3 {
+    margin-top: 30px;
+}
+
+.schedule-cards {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.schedule-card {
+    padding: 40px;
+    background: #f7f9fc;
+    border-radius: 10px;
+    border-top: 4px solid #f5a900;
+}
+
+.schedule-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.time {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.fee {
+    margin-top: 50px;
+}
+
+.fee p {
+    margin: 5px;
+}
+
+.fee h2 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-section {
+    padding: 100px 50px;
+    background: #f7f9fc;
+}
+
+.contact-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.contact-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.contact-header > p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.contact-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.contact-card p {
+    line-height: 1.7;
+}
+
+.contact-card .btn-primary {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   JOIN / ENQUIRY FORM
+   ========================================================= */
+
+.join-section {
+    padding: 100px 50px;
+    background: #ffffff;
+}
+
+.join-header {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.join-header h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.join-header > p:last-child {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.enquiry-form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cfd6df;
+    border-radius: 7px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d99a12;
+    box-shadow: 0 0 0 3px rgba(245, 169, 0, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.enquiry-form .btn-primary {
+    border: none;
+    cursor: pointer;
+    padding: 14px 28px;
+}
+
+/* =========================================================
+   THUNDER SPORTS CLUB
+   ADMIN LOGIN - PREMIUM LIGHT DESIGN
+   ========================================================= */
+
+body:has(.admin-login) {
+    min-height: 100vh;
+    margin: 0;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(245, 169, 0, 0.08),
+            transparent 30%
+        ),
+        #f6f8fb;
+
+    color: #172033;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================================
+   LOGIN HEADER
+   ========================================================= */
+
+body:has(.admin-login) header {
+    background: #ffffff;
+
+    padding: 16px 45px;
+
+    border-bottom: 1px solid #e8ebf0;
+
+    box-shadow:
+        0 2px 12px rgba(15, 23, 42, 0.04);
+}
+
+
+body:has(.admin-login) .logo-container {
+    gap: 14px;
+}
+
+
+body:has(.admin-login) .logo-container img {
+    width: 58px;
+    height: 58px;
+
+    object-fit: contain;
+
+    border-radius: 50%;
+
+    animation:
+        loginLogoAppear 0.7s ease-out both;
+}
+
+
+body:has(.admin-login) .logo-container h1 {
+    color: #172033;
+
+    font-size: 21px;
+
+    letter-spacing: 0.2px;
+}
+
+
+body:has(.admin-login) .logo-container p {
+    color: #64748b;
+
+    font-size: 12px;
+
+    margin-top: 3px;
+}
+
+
+/* =========================================================
+   LOGIN MAIN AREA
+   ========================================================= */
+
+body:has(.admin-login) main {
+    flex: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 55px 20px 70px;
+}
+
+
+/* =========================================================
+   LOGIN CARD
+   ========================================================= */
+
+body:has(.admin-login) .admin-login {
+    width: 100%;
+
+    max-width: 430px;
+
+    background: #ffffff;
+
+    padding: 42px 42px 38px;
+
+    border: 1px solid #e6eaf0;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 18px 45px rgba(15, 23, 42, 0.08);
+
+    position: relative;
+
+    overflow: hidden;
+
+    animation:
+        loginCardAppear 0.65s ease-out both;
+}
+
+
+/* Small premium accent line */
+
+body:has(.admin-login) .admin-login::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #f5a900,
+            #2563eb
+        );
+
+    transform-origin: left;
+
+    animation:
+        accentLineAppear 0.8s ease-out 0.2s both;
+}
+
+
+/* =========================================================
+   LOGIN TEXT
+   ========================================================= */
+
+body:has(.admin-login) .admin-login .section-label {
+    color: #d98f00;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.14em;
+
+    margin: 0 0 10px;
+
+    animation:
+        loginTextAppear 0.5s ease-out 0.15s both;
+}
+
+
+body:has(.admin-login) .admin-login h2 {
+    margin: 0 0 10px;
+
+    color: #172033;
+
+    font-size: 31px;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.5px;
+
+    animation:
+        loginTextAppear 0.5s ease-out 0.2s both;
+}
+
+
+body:has(.admin-login) .admin-login > p:not(.section-label) {
+    margin: 0 0 30px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    animation:
+        loginTextAppear 0.5s ease-out 0.25s both;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm > div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+body:has(.admin-login) #adminLoginForm label {
+    color: #334155;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm input {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    height: 48px;
+
+    padding: 0 14px;
+
+    border: 1px solid #d9dee7;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: #172033;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+body:has(.admin-login) #adminLoginForm input::placeholder {
+    color: #a0a8b5;
+}
+
+
+body:has(.admin-login) #adminLoginForm input:hover {
+    border-color: #b9c1ce;
+}
+
+
+body:has(.admin-login) #adminLoginForm input:focus {
+    border-color: #f5a900;
+
+    box-shadow:
+        0 0 0 3px rgba(245, 169, 0, 0.12);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm .btn-primary {
+    width: 100%;
+
+    height: 49px;
+
+    margin-top: 3px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #172033,
+            #24324b
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
+
+    cursor: pointer;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+body:has(.admin-login) #adminLoginForm .btn-primary:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #24324b,
+            #30435f
+        );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(23, 32, 51, 0.16);
+}
+
+
+body:has(.admin-login) #adminLoginForm .btn-primary:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   BUTTON SHINE
+   Very subtle - not flashy
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm .btn-primary::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 60%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, 0.12),
+            transparent
+        );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.6s ease;
+}
+
+
+body:has(.admin-login) #adminLoginForm .btn-primary:hover::after {
+    left: 130%;
+}
+
+
+/* =========================================================
+   LOGIN MESSAGE
+   ========================================================= */
+
+body:has(.admin-login) #loginMessage {
+    min-height: 20px;
+
+    margin: -5px 0 0;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* Success message */
+
+body:has(.admin-login) #loginMessage.success {
+    color: #15803d;
+
+    animation:
+        messageAppear 0.35s ease-out both;
+}
+
+
+/* Error message */
+
+body:has(.admin-login) #loginMessage.error {
+    color: #dc2626;
+
+    animation:
+        messageAppear 0.35s ease-out both;
+}
+
+
+/* =========================================================
+   LOADING STATE
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm .btn-primary.loading {
+    pointer-events: none;
+
+    opacity: 0.9;
+}
+
+
+body:has(.admin-login) #adminLoginForm .btn-primary.loading::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 15px;
+    height: 15px;
+
+    margin-right: 9px;
+
+    vertical-align: -2px;
+
+    border: 2px solid rgba(255, 255, 255, 0.35);
+
+    border-top-color: #ffffff;
+
+    border-radius: 50%;
+
+    animation:
+        loginSpinner 0.7s linear infinite;
+}
+
+
+/* =========================================================
+   SUCCESS STATE
+   ========================================================= */
+
+body:has(.admin-login) #adminLoginForm .btn-primary.success {
+    background: #15803d;
+
+    pointer-events: none;
+
+    animation:
+        successButton 0.35s ease-out both;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes loginLogoAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.88);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+@keyframes loginCardAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes accentLineAppear {
+
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+
+}
+
+
+@keyframes loginTextAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes messageAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes loginSpinner {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes successButton {
+
+    0% {
+        transform: scale(0.98);
+    }
+
+    60% {
+        transform: scale(1.02);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    body:has(.admin-login) header {
+        padding: 14px 20px;
+    }
+
+
+    body:has(.admin-login) .logo-container img {
+        width: 50px;
+        height: 50px;
+    }
+
+
+    body:has(.admin-login) .logo-container h1 {
+        font-size: 17px;
+    }
+
+
+    body:has(.admin-login) .logo-container p {
+        font-size: 11px;
+    }
+
+
+    body:has(.admin-login) main {
+        padding: 35px 15px 50px;
+    }
+
+
+    body:has(.admin-login) .admin-login {
+        padding: 35px 24px 30px;
+
+        border-radius: 17px;
+    }
+
+
+    body:has(.admin-login) .admin-login h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body:has(.admin-login) *,
+    body:has(.admin-login) *::before,
+    body:has(.admin-login) *::after {
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+body:has(.admin-login) {
+    background: red !important;
+}
+
+body:has(.admin-login) .logo-container img {
+    width: 60px !important;
+    height: 60px !important;
+}
+
+
+/* =========================================================
+   THUNDER SPORTS CLUB
+   ADMIN LOGIN PAGE
+   PROFESSIONAL LIGHT DESIGN
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   LOGIN PAGE BASE
+--------------------------------------------------------- */
+
+.admin-login-page {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f8fafc 0%,
+            #f1f5f9 55%,
+            #fffaf0 100%
+        );
+
+    color: #172033;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow-x: hidden;
+}
+
+
+/* ---------------------------------------------------------
+   BACKGROUND
+--------------------------------------------------------- */
+
+.login-background {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+}
+
+
+.background-grid {
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 32, 51, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(23, 32, 51, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+}
+
+
+.background-glow {
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    filter: blur(80px);
+
+    opacity: 0.12;
+}
+
+
+.glow-one {
+    top: -150px;
+    right: -100px;
+
+    background: #f5a900;
+}
+
+
+.glow-two {
+    bottom: -180px;
+    left: -120px;
+
+    background: #2563eb;
+}
+
+
+/* ---------------------------------------------------------
+   HEADER
+--------------------------------------------------------- */
+
+.login-header {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 22px 55px;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    border-bottom: 1px solid #e5e7eb;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.login-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.login-logo {
+    width: 52px !important;
+    height: 52px !important;
+
+    object-fit: contain;
+
+    border-radius: 50%;
+
+    animation:
+        loginLogoEnter 0.7s ease-out both;
+}
+
+
+.login-brand-text h1 {
+    margin: 0;
+
+    font-size: 22px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    color: #172033;
+}
+
+
+.login-brand-text span {
+    display: block;
+
+    margin-top: 2px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    color: #d98f00;
+}
+
+
+/* ---------------------------------------------------------
+   MAIN LOGIN AREA
+--------------------------------------------------------- */
+
+.login-main {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 1180px;
+
+    margin: 0 auto;
+
+    padding: 70px 40px;
+
+    box-sizing: border-box;
+
+    display: grid;
+
+    grid-template-columns: 1fr 430px;
+
+    gap: 90px;
+
+    align-items: center;
+
+    flex: 1;
+}
+
+
+/* ---------------------------------------------------------
+   LEFT INTRO
+--------------------------------------------------------- */
+
+.login-intro {
+    animation:
+        loginIntroEnter 0.7s ease-out 0.1s both;
+}
+
+
+.login-kicker {
+    margin: 0 0 16px;
+
+    color: #d98f00;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+
+.login-intro h2 {
+    margin: 0 0 22px;
+
+    font-size: clamp(42px, 5vw, 64px);
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+
+    color: #172033;
+}
+
+
+.login-intro h2 span {
+    color: #d98f00;
+}
+
+
+.login-description {
+    max-width: 600px;
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* ---------------------------------------------------------
+   FEATURES
+--------------------------------------------------------- */
+
+.login-features {
+    margin-top: 35px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+.login-feature {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    max-width: 430px;
+}
+
+
+.login-feature span {
+    color: #d98f00;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+.login-feature p {
+    margin: 0;
+
+    color: #334155;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* ---------------------------------------------------------
+   LOGIN CARD
+--------------------------------------------------------- */
+
+.admin-login-card {
+    position: relative;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 18px;
+
+    padding: 38px;
+
+    box-shadow:
+        0 20px 55px rgba(15, 23, 42, 0.10);
+
+    animation:
+        loginCardEnter 0.7s ease-out 0.15s both;
+}
+
+
+/* Small gold line at top */
+
+.admin-login-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 35px;
+    right: 35px;
+
+    height: 3px;
+
+    background: #f5a900;
+
+    border-radius: 0 0 5px 5px;
+}
+
+
+/* ---------------------------------------------------------
+   CARD TOP
+--------------------------------------------------------- */
+
+.login-card-top {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 8px;
+}
+
+
+.login-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #fff7df;
+
+    color: #d98f00;
+
+    font-size: 22px;
+
+    animation:
+        iconPulse 2.5s ease-in-out infinite;
+}
+
+
+.login-card-top .section-label {
+    margin: 0 0 4px;
+
+    color: #d98f00;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+.login-card-top h2 {
+    margin: 0;
+
+    color: #172033;
+
+    font-size: 25px;
+}
+
+
+/* ---------------------------------------------------------
+   SUBTITLE
+--------------------------------------------------------- */
+
+.login-subtitle {
+    margin: 0 0 28px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* ---------------------------------------------------------
+   FORM
+--------------------------------------------------------- */
+
+.login-field {
+    margin-bottom: 20px;
+}
+
+
+.login-field label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #334155;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.input-wrapper {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.input-icon {
+    position: absolute;
+
+    left: 14px;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+
+    pointer-events: none;
+}
+
+
+.login-field input {
+    width: 100%;
+
+    height: 46px;
+
+    box-sizing: border-box;
+
+    padding: 0 14px 0 40px;
+
+    border: 1px solid #d7dce3;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #172033;
+
+    font-size: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.login-field input::placeholder {
+    color: #9ca3af;
+}
+
+
+.login-field input:focus {
+    border-color: #f5a900;
+
+    box-shadow:
+        0 0 0 3px rgba(245, 169, 0, 0.12);
+}
+
+
+/* ---------------------------------------------------------
+   LOGIN BUTTON
+--------------------------------------------------------- */
+
+.login-submit-button {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 48px;
+
+    margin-top: 8px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #172033;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.login-submit-button:hover {
+    background: #24324d;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 18px rgba(23, 32, 51, 0.18);
+}
+
+
+.login-submit-button:active {
+    transform: translateY(0);
+}
+
+
+.login-arrow {
+    margin-left: 8px;
+
+    font-size: 18px;
+
+    transition:
+        transform 0.2s ease;
+}
+
+
+.login-submit-button:hover .login-arrow {
+    transform: translateX(4px);
+}
+
+
+/* ---------------------------------------------------------
+   LOADING STATE
+--------------------------------------------------------- */
+
+.login-loader {
+    display: inline-block;
+
+    width: 16px;
+    height: 16px;
+
+    margin-left: 8px;
+
+    vertical-align: middle;
+
+    border: 2px solid rgba(255, 255, 255, 0.35);
+
+    border-top-color: #ffffff;
+
+    border-radius: 50%;
+
+    animation:
+        loginSpin 0.7s linear infinite;
+}
+
+
+/* ---------------------------------------------------------
+   MESSAGE
+--------------------------------------------------------- */
+
+.login-message {
+    min-height: 20px;
+
+    margin: 14px 0 0;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    animation:
+        messageEnter 0.3s ease-out;
+}
+
+
+/* ---------------------------------------------------------
+   SECURITY NOTE
+--------------------------------------------------------- */
+
+.login-security {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    margin-top: 25px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #edf0f3;
+}
+
+
+.login-security span {
+    font-size: 13px;
+}
+
+
+.login-security p {
+    margin: 0;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+}
+
+
+/* ---------------------------------------------------------
+   FOOTER
+--------------------------------------------------------- */
+
+.login-footer {
+    position: relative;
+
+    z-index: 2;
+
+    padding: 18px 30px;
+
+    border-top: 1px solid #e5e7eb;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+.login-footer p {
+    margin: 0;
+}
+
+
+.login-footer span {
+    color: #d98f00;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes loginLogoEnter {
+
+    from {
+        opacity: 0;
+        transform: scale(0.85) rotate(-8deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+
+}
+
+
+@keyframes loginIntroEnter {
+
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+@keyframes loginCardEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes iconPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+}
+
+
+@keyframes loginSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes messageEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .login-main {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+
+        max-width: 650px;
+
+        padding:
+            55px 25px;
+    }
+
+
+    .login-intro {
+        text-align: center;
+    }
+
+
+    .login-description {
+        margin: 0 auto;
+    }
+
+
+    .login-features {
+        align-items: center;
+    }
+
+
+    .login-feature {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .login-header {
+        padding: 18px 20px;
+    }
+
+
+    .login-logo {
+        width: 44px !important;
+        height: 44px !important;
+    }
+
+
+    .login-brand-text h1 {
+        font-size: 18px;
+    }
+
+
+    .login-main {
+        padding:
+            40px 18px;
+    }
+
+
+    .login-intro h2 {
+        font-size: 40px;
+
+        letter-spacing: -1px;
+    }
+
+
+    .admin-login-card {
+        padding: 28px 22px;
+
+        border-radius: 14px;
+    }
+
+
+    .login-footer {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}

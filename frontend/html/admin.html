@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - Thunder Sports Club</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==================================================
+         HEADER
+    ================================================== -->
+
+    <header>
+
+        <div class="logo-container">
+
+            <img
+                src="../assets/logo.jpeg"
+                alt="Thunder Sports Club Logo"
+            >
+
+            <div>
+
+                <h1>Thunder Sports Club</h1>
+
+                <p>Admin Dashboard</p>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="logoutButton"
+            class="logout-button"
+        >
+            Logout
+        </button>
+
+    </header>
+
+
+
+    <!-- ==================================================
+         MAIN
+    ================================================== -->
+
+    <main>
+
+        <section class="admin-dashboard">
+
+
+            <!-- ==================================================
+                 DASHBOARD HEADER
+            ================================================== -->
+
+            <div class="admin-header">
+
+                <div>
+
+                    <p class="section-label">
+                        ADMIN PANEL
+                    </p>
+
+                    <h2>
+                        Student Enquiries
+                    </h2>
+
+                    <p>
+                        Monitor and manage enquiries submitted
+                        by students and parents.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 ENQUIRY STATISTICS
+            ================================================== -->
+
+            <div class="admin-stats">
+
+                <div class="stat-card">
+                    <h3 id="enquiryCount">0</h3>
+                    <p>Total Enquiries</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="morningCount">0</h3>
+                    <p>Morning Batch</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="eveningCount">0</h3>
+                    <p>Evening Batch</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="beginnerCount">0</h3>
+                    <p>Beginners</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="someExperienceCount">0</h3>
+                    <p>Some Experience</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="experiencedCount">0</h3>
+                    <p>Experienced</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="newCount">0</h3>
+                    <p>New</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="contactedCount">0</h3>
+                    <p>Contacted</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="convertedCount">0</h3>
+                    <p>Converted</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="closedCount">0</h3>
+                    <p>Closed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="conversionRate">0%</h3>
+                    <p>Conversion Rate</p>
+                </div>
+
+            </div>
+
+<!-- ==================================================
+     UPCOMING FOLLOW-UPS
+================================================== -->
+
+<div class="follow-ups-dashboard">
+
+    <div class="follow-ups-header">
+
+        <div>
+            <p class="section-label">
+                FOLLOW-UP MANAGEMENT
+            </p>
+
+            <h3>
+                Upcoming Follow-ups
+            </h3>
+
+            <p>
+                Enquiries that require admin attention.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div
+        id="upcomingFollowUps"
+        class="upcoming-follow-ups"
+    >
+
+        <!-- Follow-ups will be loaded by admin.js -->
+
+    </div>
+
+</div>
+
+            <!-- ==================================================
+                 CHARTS
+            ================================================== -->
+
+            <div class="admin-charts">
+
+                <div class="chart-card">
+
+                    <h3>
+                        Batch Distribution
+                    </h3>
+
+                    <canvas id="batchChart"></canvas>
+
+                </div>
+
+
+                <div class="chart-card">
+
+                    <h3>
+                        Experience Distribution
+                    </h3>
+
+                    <canvas id="experienceChart"></canvas>
+
+                </div>
+
+
+                <div class="chart-card">
+
+                    <h3>
+                        Status Distribution
+                    </h3>
+
+                    <canvas id="statusChart"></canvas>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 FILTERS
+            ================================================== -->
+
+            <div class="admin-filters">
+
+                <div class="filter-group">
+
+                    <label for="searchInput">
+                        Search
+                    </label>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Student, parent or phone..."
+                    >
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="batchFilter">
+                        Batch
+                    </label>
+
+                    <select id="batchFilter">
+
+                        <option value="All">
+                            All Batches
+                        </option>
+
+                        <option value="Morning">
+                            Morning
+                        </option>
+
+                        <option value="Evening">
+                            Evening
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="experienceFilter">
+                        Experience
+                    </label>
+
+                    <select id="experienceFilter">
+
+                        <option value="All">
+                            All Experience
+                        </option>
+
+                        <option value="Beginner">
+                            Beginner
+                        </option>
+
+                        <option value="Some Experience">
+                            Some Experience
+                        </option>
+
+                        <option value="Experienced">
+                            Experienced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="statusFilter">
+                        Status
+                    </label>
+
+                    <select id="statusFilter">
+
+                        <option value="All">
+                            All Status
+                        </option>
+
+                        <option value="New">
+                            New
+                        </option>
+
+                        <option value="Contacted">
+                            Contacted
+                        </option>
+
+                        <option value="Converted">
+                            Converted
+                        </option>
+
+                        <option value="Closed">
+                            Closed
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button id="clearFilters">
+                    Clear Filters
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 ENQUIRY TABLE
+            ================================================== -->
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Student</th>
+
+                            <th>Age</th>
+
+                            <th>Parent</th>
+
+                            <th>Phone</th>
+
+                            <th>Batch</th>
+
+                            <th>Experience</th>
+
+                            <th>Status</th>
+
+                            <th>Message</th>
+
+                            <th>Date</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="enquiryTableBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 PAGINATION
+            ================================================== -->
+
+            <div class="pagination">
+
+                <button id="previousPage">
+                    Previous
+                </button>
+
+                <span id="pageInfo">
+                    Page 1 of 1
+                </span>
+
+                <button id="nextPage">
+                    Next
+                </button>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 PHASE 5 - PAYMENT MANAGEMENT
+            ================================================== -->
+
+            <section class="payment-management">
+
+
+                <!-- PAYMENT HEADER -->
+
+                <div class="admin-header">
+
+                    <div>
+
+                        <p class="section-label">
+                            FINANCE
+                        </p>
+
+                        <h2>
+                            Fee & Payment Management
+                        </h2>
+
+                        <p>
+                            Track student fees, payments and outstanding balances.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PAYMENT STATISTICS -->
+
+                <div class="admin-stats">
+
+
+                    <div class="stat-card">
+
+                        <h3 id="totalFeeAmount">
+                            ₹0
+                        </h3>
+
+                        <p>
+                            Total Fees
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3 id="totalCollectedAmount">
+                            ₹0
+                        </h3>
+
+                        <p>
+                            Amount Collected
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3 id="totalPendingAmount">
+                            ₹0
+                        </h3>
+
+                        <p>
+                            Pending Amount
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3 id="totalPaymentRecords">
+                            0
+                        </h3>
+
+                        <p>
+                            Payment Records
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ADD PAYMENT -->
+
+                <div class="payment-form-container">
+
+
+                    <h3>
+                        Add Student Payment
+                    </h3>
+
+
+                    <form id="paymentForm">
+
+
+                        <div class="filter-group">
+
+                            <label for="paymentEnquiryId">
+                                Enquiry ID
+                            </label>
+
+                            <input
+                                type="number"
+                                id="paymentEnquiryId"
+                                placeholder="Enter enquiry ID"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="filter-group">
+
+                            <label for="totalFee">
+                                Total Fee
+                            </label>
+
+                            <input
+                                type="number"
+                                id="totalFee"
+                                placeholder="Enter total fee"
+                                min="1"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="filter-group">
+
+                            <label for="amountPaid">
+                                Amount Paid
+                            </label>
+
+                            <input
+                                type="number"
+                                id="amountPaid"
+                                placeholder="Enter amount paid"
+                                min="0"
+                                value="0"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="filter-group">
+
+                            <label for="paymentMethod">
+                                Payment Method
+                            </label>
+
+                            <select id="paymentMethod">
+
+                                <option value="">
+                                    Select Method
+                                </option>
+
+                                <option value="Cash">
+                                    Cash
+                                </option>
+
+                                <option value="UPI">
+                                    UPI
+                                </option>
+
+                                <option value="Card">
+                                    Card
+                                </option>
+
+                                <option value="Bank Transfer">
+                                    Bank Transfer
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="filter-group">
+
+                            <label for="paymentNotes">
+                                Notes
+                            </label>
+
+                            <input
+                                type="text"
+                                id="paymentNotes"
+                                placeholder="Optional notes"
+                            >
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="btn-primary"
+                        >
+                            Add Payment
+                        </button>
+
+
+                        <p id="paymentMessage"></p>
+
+
+                    </form>
+
+                </div>
+
+<!-- ==================================================
+     PAYMENT FILTERS
+================================================== -->
+
+<div class="admin-filters payment-filters">
+
+    <div class="filter-group">
+
+        <label for="paymentSearchInput">
+            Search Student
+        </label>
+
+        <input
+            type="text"
+            id="paymentSearchInput"
+            placeholder="Search student name..."
+        >
+
+    </div>
+
+
+    <div class="filter-group">
+
+        <label for="paymentStatusFilter">
+            Payment Status
+        </label>
+
+        <select id="paymentStatusFilter">
+
+            <option value="All">
+                All Status
+            </option>
+
+            <option value="Pending">
+                Pending
+            </option>
+
+            <option value="Paid">
+                Paid
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div class="filter-group">
+
+        <label for="paymentMethodFilter">
+            Payment Method
+        </label>
+
+        <select id="paymentMethodFilter">
+
+            <option value="All">
+                All Methods
+            </option>
+
+            <option value="Cash">
+                Cash
+            </option>
+
+            <option value="UPI">
+                UPI
+            </option>
+
+            <option value="Card">
+                Card
+            </option>
+
+            <option value="Bank Transfer">
+                Bank Transfer
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <button
+        type="button"
+        id="clearPaymentFilters"
+    >
+        Clear Filters
+    </button>
+
+</div>
+
+                <!-- PAYMENT TABLE -->
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>ID</th>
+
+                                <th>Student</th>
+
+                                <th>Enquiry ID</th>
+
+                                <th>Total Fee</th>
+
+                                <th>Paid</th>
+
+                                <th>Balance</th>
+
+                                <th>Status</th>
+
+                                <th>Method</th>
+
+                                <th>Date</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="paymentTableBody">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+            </section>
+
+
+<!-- ==================================================
+     EDIT PAYMENT MODAL
+================================================== -->
+
+<div
+    id="editPaymentModal"
+    class="enquiry-modal"
+>
+
+    <div class="enquiry-modal-content">
+
+        <!-- MODAL HEADER -->
+
+        <div class="modal-header">
+
+            <h2>
+                Edit Payment
+            </h2>
+
+            <button
+                id="cancelEditPayment"
+                type="button"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- EDIT PAYMENT FORM -->
+
+        <form id="editPaymentForm">
+
+            <!-- HIDDEN PAYMENT ID -->
+
+            <input
+                type="hidden"
+                id="editPaymentId"
+            >
+
+
+            <!-- TOTAL FEE -->
+
+            <div class="filter-group">
+
+                <label for="editTotalFee">
+                    Total Fee
+                </label>
+
+                <input
+                    type="number"
+                    id="editTotalFee"
+                    min="1"
+                    placeholder="Enter total fee"
+                    required
+                >
+
+            </div>
+
+
+            <!-- AMOUNT PAID -->
+
+            <div class="filter-group">
+
+                <label for="editAmountPaid">
+                    Amount Paid
+                </label>
+
+                <input
+                    type="number"
+                    id="editAmountPaid"
+                    min="0"
+                    placeholder="Enter amount paid"
+                    required
+                >
+
+            </div>
+
+
+            <!-- PAYMENT METHOD -->
+
+            <div class="filter-group">
+
+                <label for="editPaymentMethod">
+                    Payment Method
+                </label>
+
+                <select id="editPaymentMethod">
+
+                    <option value="">
+                        Select Method
+                    </option>
+
+                    <option value="Cash">
+                        Cash
+                    </option>
+
+                    <option value="UPI">
+                        UPI
+                    </option>
+
+                    <option value="Card">
+                        Card
+                    </option>
+
+                    <option value="Bank Transfer">
+                        Bank Transfer
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- NOTES -->
+
+            <div class="filter-group">
+
+                <label for="editPaymentNotes">
+                    Notes
+                </label>
+
+                <textarea
+                    id="editPaymentNotes"
+                    rows="4"
+                    placeholder="Optional notes"
+                ></textarea>
+
+            </div>
+
+
+            <!-- FORM MESSAGE -->
+
+            <p
+                id="editPaymentMessage"
+                class="follow-up-message"
+            ></p>
+
+
+            <!-- BUTTONS -->
+
+            <div class="payment-modal-actions">
+
+                <button
+                    type="button"
+                    id="cancelEditPaymentButton"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="submit"
+                    id="saveEditPayment"
+                    class="btn-primary"
+                >
+                    Save Changes
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==================================================
+         ENQUIRY DETAILS MODAL
+    ================================================== -->
+
+    <div
+        id="enquiryModal"
+        class="enquiry-modal"
+    >
+
+        <div class="enquiry-modal-content">
+
+
+            <div class="modal-header">
+
+                <h2>
+                    Enquiry Details
+                </h2>
+
+                <button
+                    id="closeModal"
+                    type="button"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+
+            <div class="enquiry-details">
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Student Name
+                    </span>
+
+                    <strong id="detailStudentName"></strong>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Age
+                    </span>
+
+                    <strong id="detailAge"></strong>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Parent Name
+                    </span>
+
+                    <strong id="detailParentName"></strong>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Phone
+                    </span>
+
+                    <strong id="detailPhone"></strong>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Batch
+                    </span>
+
+                    <strong id="detailBatch"></strong>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Experience
+                    </span>
+
+                    <strong id="detailExperience"></strong>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Status
+                    </span>
+
+                    <strong id="detailStatus"></strong>
+
+                </div>
+
+
+                <div class="detail-item detail-message">
+
+                    <span>
+                        Message
+                    </span>
+
+                    <p id="detailMessage"></p>
+
+                </div>
+
+
+                <div class="detail-item">
+
+                    <span>
+                        Submitted On
+                    </span>
+
+                    <strong id="detailDate"></strong>
+
+                </div>
+
+
+
+                <!-- FOLLOW-UP MANAGEMENT -->
+
+                <div class="follow-up-section">
+
+                    <h3>
+                        Follow-up Management
+                    </h3>
+
+
+                    <div class="follow-up-field">
+
+                        <label for="followUpDate">
+                            Follow-up Date
+                        </label>
+
+                        <input
+                            type="datetime-local"
+                            id="followUpDate"
+                        >
+
+                    </div>
+
+
+                    <div class="follow-up-field">
+
+                        <label for="adminNotes">
+                            Admin Notes
+                        </label>
+
+                        <textarea
+                            id="adminNotes"
+                            rows="4"
+                            placeholder="Add notes about this enquiry..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        id="saveFollowUp"
+                        class="save-follow-up-button"
+                    >
+                        Save Follow-up
+                    </button>
+
+
+                    <p
+                        id="followUpMessage"
+                        class="follow-up-message"
+                    ></p>
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="../js/admin.js"></script>
+
+
+</body>
+
+</html>
+

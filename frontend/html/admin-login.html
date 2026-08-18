@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Admin Login | Thunder Sports Club</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/admin-login.css"
+    >
+
+</head>
+
+
+<body class="admin-login-page">
+
+
+    <!-- ==========================================
+         BACKGROUND EFFECTS
+    =========================================== -->
+
+    <div class="login-background">
+
+        <div class="background-glow glow-one"></div>
+
+        <div class="background-glow glow-two"></div>
+
+        <div class="background-grid"></div>
+
+    </div>
+
+
+    <!-- ==========================================
+         TOP BRAND
+    =========================================== -->
+
+    <header class="login-header">
+
+        <div class="login-brand">
+
+            <img
+                src="../assets/logo.jpeg"
+                alt="Thunder Sports Club Logo"
+                class="login-logo"
+            >
+
+            <div class="login-brand-text">
+
+                <h1>
+                    THUNDER
+                </h1>
+
+                <span>
+                    SPORTS CLUB
+                </span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN LOGIN AREA
+    =========================================== -->
+
+    <main class="login-main">
+
+
+        <!-- LEFT BRAND PANEL -->
+
+        <section class="login-intro">
+
+            <p class="login-kicker">
+                THUNDER SPORTS CLUB
+            </p>
+
+            <h2>
+                Train Hard.<br>
+                <span>Fight Strong.</span>
+            </h2>
+
+            <p class="login-description">
+                Manage student enquiries, follow-ups,
+                payments and club operations from one
+                secure administration portal.
+            </p>
+
+
+            <div class="login-features">
+
+                <div class="login-feature">
+                    <span>01</span>
+                    <p>Student Management</p>
+                </div>
+
+                <div class="login-feature">
+                    <span>02</span>
+                    <p>Enquiry Tracking</p>
+                </div>
+
+                <div class="login-feature">
+                    <span>03</span>
+                    <p>Payment Management</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             LOGIN CARD
+        ======================================= -->
+
+        <section class="admin-login-card">
+
+
+            <div class="login-card-top">
+
+                <div class="login-icon">
+                    ⚡
+                </div>
+
+                <div>
+
+                    <p class="section-label">
+                        SECURE ACCESS
+                    </p>
+
+                    <h2>
+                        Admin Portal
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <p class="login-subtitle">
+                Sign in to continue to your dashboard.
+            </p>
+
+
+            <!-- ==================================
+                 LOGIN FORM
+            =================================== -->
+
+            <form id="adminLoginForm">
+
+
+                <!-- USERNAME -->
+
+                <div class="login-field">
+
+                    <label for="username">
+                        Username
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ◉
+                        </span>
+
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="Enter username"
+                            autocomplete="username"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="login-field">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ◆
+                        </span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    class="login-submit-button btn-primary"
+                    id="loginButton"
+                >
+
+                    <span id="loginButtonText">
+                        Enter Dashboard
+                    </span>
+
+                    <span
+                        id="loginLoader"
+                        class="login-loader"
+                        hidden
+                    ></span>
+
+                    <span class="login-arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+                <!-- RESPONSE MESSAGE -->
+
+                <p
+                    id="loginMessage"
+                    class="login-message"
+                ></p>
+
+
+            </form>
+
+
+            <!-- SECURITY NOTE -->
+
+            <div class="login-security">
+
+                <span>
+                    🔒
+                </span>
+
+                <p>
+                    Authorized personnel only
+                </p>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer class="login-footer">
+
+        <p>
+            © 2026 Thunder Sports Club
+        </p>
+
+        <span>
+            ADMINISTRATION PORTAL
+        </span>
+
+    </footer>
+
+
+    <script src="../js/admin-login.js"></script>
+
+</body>
+
+</html>
+
